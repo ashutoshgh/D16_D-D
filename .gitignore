@@ -39,3 +39,22 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# IDE
+.idea/
+
+# Logs and crash reports
+*.log
+crash.log
+release_crash*.log
+build_release_log.txt
+bundle_log.txt
+log.txt
+full_log.log
+
+# Temporary debug/refactor scripts
+fix_theme_prop.js
+refactor_dice.js
+
+# Pre-built bundles (regenerated on build)
+assets/index.android.bundle
